@@ -54,7 +54,7 @@ import { findConflictsFor, replaceConflicts } from "./keybinding-settings.js";
 // shortcut a user has already set.
 const CONFLICT_PROMPT_RETRY_SECONDS = 2;
 const CONFLICT_PROMPT_MAX_ATTEMPTS = 30;
-const TOGGLE_KEYBINDING_NAME = "toggle-shortcut";
+const TOGGLE_KEYBINDING_NAME = "toggle-superbar";
 const FILE_SEARCH_DELAY_MS = 80;
 const REMOTE_SEARCH_DELAY_MS = 220;
 // Clipboard writes are coalesced: a burst of copies produces one disk write
@@ -863,7 +863,7 @@ export default class SearchBar extends Extension {
     this._updateTheme();
 
     this._settings.connectObject(
-      "changed::toggle-shortcut",
+      "changed::toggle-superbar",
       () => this._ensureKeybinding(),
       "changed::bar-width",
       () => {
@@ -931,7 +931,7 @@ export default class SearchBar extends Extension {
   // GSettings keybinding keys are always lists; Superbar uses only the first
   // entry, and an empty list means the shortcut was turned off.
   _toggleAccel() {
-    const [accel = ""] = this._settings.get_strv("toggle-shortcut");
+    const [accel = ""] = this._settings.get_strv("toggle-superbar");
     return accel;
   }
 

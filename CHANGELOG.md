@@ -20,6 +20,10 @@ Releases are cut by pushing a `v*` tag, which triggers the packaging workflow.
 
 ### Changed
 
+- The toggle shortcut now lives under the `toggle-superbar` key rather than
+  `toggle-shortcut`, so a binding registered by another extension through
+  Mutter cannot collide with it. A shortcut set before this change has to be
+  set once more.
 - The headless-Shell setup the showcase renderer used moved to
   `scripts/headless-session.mjs`, so the renderer and the smoke test share one
   copy instead of growing two that drift.
