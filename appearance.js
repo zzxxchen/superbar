@@ -28,6 +28,11 @@ export const SURFACE_COLOR_PRESETS = Object.freeze({
       label: "Mist",
       color: Object.freeze([241, 244, 243]),
     }),
+    Object.freeze({
+      key: "whitesur",
+      label: "WhiteSur",
+      color: Object.freeze([255, 255, 255]),
+    }),
   ]),
   dark: Object.freeze([
     Object.freeze({
@@ -59,6 +64,11 @@ export const SURFACE_COLOR_PRESETS = Object.freeze({
       key: "oled-black",
       label: "OLED Black",
       color: Object.freeze([13, 13, 13]),
+    }),
+    Object.freeze({
+      key: "whitesur",
+      label: "WhiteSur",
+      color: Object.freeze([51, 51, 51]),
     }),
   ]),
 });

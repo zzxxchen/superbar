@@ -60,6 +60,11 @@ test("the current neutral colors remain the defaults", () => {
   assert.deepEqual(getSurfaceColor("dark", "neutral"), [23, 23, 23]);
 });
 
+test("the WhiteSur preset uses the theme's own surface colors", () => {
+  assert.deepEqual(getSurfaceColor("light", "whitesur"), [255, 255, 255]);
+  assert.deepEqual(getSurfaceColor("dark", "whitesur"), [51, 51, 51]);
+});
+
 test("an unknown preset falls back to the neutral color", () => {
   assert.deepEqual(getSurfaceColor("light", "unknown"), [245, 245, 244]);
   assert.deepEqual(getSurfaceColor("dark", "unknown"), [23, 23, 23]);

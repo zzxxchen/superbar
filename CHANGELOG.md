@@ -10,6 +10,10 @@ Releases are cut by pushing a `v*` tag, which triggers the packaging workflow.
 
 ### Added
 
+- A WhiteSur background preset that follows the WhiteSur GNOME theme: pure
+  white in light, `#333333` in dark, with corners, accent, selection and
+  footer keys restyled to match. The restyling is scoped to that preset, so
+  every other color is unchanged.
 - `make smoke` drives the installed extension with real keyboard, pointer and
   touch events in a throwaway headless Shell and asserts what the bar did.
   The touch dismissal bug fixed in 1.3.1 was invisible to both reading and the

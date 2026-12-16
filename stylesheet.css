@@ -661,3 +661,170 @@
     border-color: rgba(255, 255, 255, 0.12);
     color: rgba(255, 255, 255, 0.62);
 }
+
+/* =====================================================================
+ * WhiteSur preset
+ * Applied only while the active background preset is "whitesur"; the
+ * extension adds .whitesur to the container in that case. Every other
+ * preset keeps the stock Superbar styling above.
+ * ===================================================================== */
+
+.spotlight-container.whitesur,
+.whitesur .spotlight-material,
+.whitesur .spotlight-content {
+    border-radius: 14px;
+}
+
+/* The scrollbar overlays the rows; reserve its width now that the
+ * selection is opaque. */
+.whitesur .spotlight-results-box {
+    padding: 8px 14px 8px 6px;
+}
+
+.whitesur .spotlight-entry,
+.whitesur .spotlight-entry:focus {
+    caret-color: rgba(46, 124, 247, 0.94);
+    selection-background-color: rgba(46, 124, 247, 0.22);
+}
+
+.whitesur.dark-mode .spotlight-entry,
+.whitesur.dark-mode .spotlight-entry:focus {
+    selection-background-color: rgba(46, 124, 247, 0.32);
+}
+
+/* WhiteSur buttons and keycaps: neutral 6px rounded rectangles with a hairline
+ * border, instead of the stock pills and blue-tinted chips. */
+.whitesur .spotlight-mode-indicator {
+    border-radius: 6px;
+}
+
+.whitesur .spotlight-mode-inner {
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    border-radius: 6px;
+    background-color: rgba(0, 0, 0, 0.05);
+    box-shadow: none;
+}
+
+.whitesur .spotlight-mode-dot {
+    background-color: #2e7cf7;
+}
+
+.whitesur .spotlight-mode-label {
+    color: rgba(55, 55, 55, 0.78);
+}
+
+.whitesur .spotlight-mode-chip {
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    border-radius: 6px;
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.whitesur .spotlight-mode-chip-label {
+    color: rgba(55, 55, 55, 0.88);
+}
+
+.whitesur .spotlight-footer-key {
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    border-radius: 6px;
+    background-color: rgba(0, 0, 0, 0.05);
+    box-shadow: none;
+    color: rgba(55, 55, 55, 0.80);
+}
+
+.whitesur .spotlight-actions-hint .spotlight-footer-key {
+    border-color: rgba(0, 0, 0, 0.07);
+    background-color: rgba(0, 0, 0, 0.05);
+    color: rgba(55, 55, 55, 0.80);
+}
+
+.whitesur.dark-mode .spotlight-mode-inner {
+    border-color: rgba(255, 255, 255, 0.10);
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.whitesur.dark-mode .spotlight-mode-label {
+    color: rgba(232, 232, 232, 0.78);
+}
+
+.whitesur.dark-mode .spotlight-mode-chip {
+    border-color: rgba(255, 255, 255, 0.10);
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.whitesur.dark-mode .spotlight-mode-chip-label {
+    color: rgba(232, 232, 232, 0.88);
+}
+
+.whitesur.dark-mode .spotlight-footer-key {
+    border-color: rgba(255, 255, 255, 0.10);
+    background-color: rgba(255, 255, 255, 0.08);
+    color: rgba(232, 232, 232, 0.80);
+}
+
+.whitesur.dark-mode .spotlight-actions-hint .spotlight-footer-key {
+    border-color: rgba(255, 255, 255, 0.10);
+    background-color: rgba(255, 255, 255, 0.08);
+    color: rgba(232, 232, 232, 0.80);
+}
+
+.whitesur .spotlight-result-copy:hover {
+    background-color: rgba(46, 124, 247, 0.10);
+}
+
+/* Solid WhiteSur selection, matching the accent-filled rows of the theme
+ * rather than the stock translucent one. */
+.whitesur .spotlight-result-row.inactive-selection,
+.whitesur .spotlight-result-row.selected,
+.whitesur .spotlight-result-row.selected:hover,
+.whitesur .spotlight-result-row:focus,
+.whitesur .spotlight-result-row.answer.selected,
+.whitesur .spotlight-result-row.answer:focus,
+.whitesur .spotlight-result-row.weather-card.selected,
+.whitesur .spotlight-result-row.weather-card:focus {
+    background-color: #2e7cf7;
+    color: #ffffff;
+}
+
+/* White foreground inside the solid selection */
+.whitesur .spotlight-result-row.selected .spotlight-result-label,
+.whitesur .spotlight-result-row:focus .spotlight-result-label,
+.whitesur .spotlight-result-row.inactive-selection .spotlight-result-label,
+.whitesur .spotlight-result-row.selected .spotlight-result-subtitle,
+.whitesur .spotlight-result-row:focus .spotlight-result-subtitle,
+.whitesur .spotlight-result-row.inactive-selection .spotlight-result-subtitle,
+.whitesur .spotlight-result-row.selected .spotlight-result-metadata,
+.whitesur .spotlight-result-row:focus .spotlight-result-metadata,
+.whitesur .spotlight-result-row.inactive-selection .spotlight-result-metadata,
+.whitesur .spotlight-result-row.selected .spotlight-result-copy,
+.whitesur .spotlight-result-row:focus .spotlight-result-copy,
+.whitesur .spotlight-result-row.inactive-selection .spotlight-result-copy,
+.whitesur .spotlight-result-row.selected .spotlight-answer-context,
+.whitesur .spotlight-result-row:focus .spotlight-answer-context,
+.whitesur .spotlight-result-row.inactive-selection .spotlight-answer-context,
+.whitesur .spotlight-result-row.selected .weather-temp,
+.whitesur .spotlight-result-row:focus .weather-temp,
+.whitesur .spotlight-result-row.inactive-selection .weather-temp,
+.whitesur .spotlight-result-row.selected .weather-city,
+.whitesur .spotlight-result-row:focus .weather-city,
+.whitesur .spotlight-result-row.inactive-selection .weather-city,
+.whitesur .spotlight-result-row.selected .weather-desc,
+.whitesur .spotlight-result-row:focus .weather-desc,
+.whitesur .spotlight-result-row.inactive-selection .weather-desc,
+.whitesur .spotlight-result-row.selected .weather-details,
+.whitesur .spotlight-result-row:focus .weather-details,
+.whitesur .spotlight-result-row.inactive-selection .weather-details {
+    color: #ffffff;
+}
+
+.whitesur .spotlight-result-row.selected .spotlight-result-icon,
+.whitesur .spotlight-result-row:focus .spotlight-result-icon,
+.whitesur .spotlight-result-row.inactive-selection .spotlight-result-icon {
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.whitesur .spotlight-result-row.selected .spotlight-result-copy:hover,
+.whitesur .spotlight-result-row:focus .spotlight-result-copy:hover,
+.whitesur .spotlight-result-row.inactive-selection .spotlight-result-copy:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+}

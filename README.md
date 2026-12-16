@@ -144,6 +144,13 @@ semantic surface, foreground, and accent colors used by GNOME applications.
 The GNOME-app palette follows light/dark and accent preference changes live.
 Background opacity can be set from 65% to 100%. It defaults to 90%.
 
+One preset is meant for the [WhiteSur](https://github.com/vinceliuice/WhiteSur-gtk-theme)
+theme: it takes the theme's own surfaces, pure white in light and `#333333` in
+dark, and switches the rest of the bar over to match — 14px popup corners, the
+`#2E7CF7` accent behind the selected row, and neutral 6px rounded footer keys
+instead of the stock pills. The styling is scoped to that preset, so picking
+any other color keeps the stock look.
+
 The bar can sit at the top, center, or bottom of the screen. At the bottom, the
 results open upward and the footer remains below them. Center is the default.
 

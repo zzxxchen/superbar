@@ -4250,6 +4250,17 @@ export default class SearchBar extends Extension {
       this._container.remove_style_class_name("dark-mode");
     }
 
+    // The WhiteSur overrides in stylesheet.css are scoped to this class, so
+    // every other background preset keeps the stock look.
+    const activePresetKey =
+      styleVariant === "dark"
+        ? this._settings.get_string("dark-color-preset")
+        : this._settings.get_string("light-color-preset");
+    if (colorSource === "superbar" && activePresetKey === "whitesur")
+      this._container.add_style_class_name("whitesur");
+    else
+      this._container.remove_style_class_name("whitesur");
+
     if (gnomeAppPalette) {
       this._container.add_style_class_name("gnome-app-colors");
     } else {
